@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "fetch-data": "tsx scripts/fetch-data.ts",
+    "build": "npm run fetch-data && next build",
     "start": "next start",
     "lint": "eslint"
   },
